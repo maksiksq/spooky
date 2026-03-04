@@ -1,0 +1,20 @@
+{
+  "sheets": [
+    {
+      "name": "skelsheet_0",
+      "frames": 37
+    },
+    {
+      "name": "skelsheet_1",
+      "frames": 77
+    },
+    {
+      "name": "skelsheet_2",
+      "frames": 211
+    },
+    {
+      "name": "skelsheet_3",
+      "frames": 84
+    }
+  ]
+}

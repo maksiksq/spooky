@@ -1,0 +1,1 @@
+ffmpeg -i skelton-frame-%02d.png -filter_complex "tile=10xX" skelsheetY.png
