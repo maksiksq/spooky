@@ -16,11 +16,12 @@ import static dev.lethargistic.spooky.spook.AnimMngr.*;
 
 @EventBusSubscriber(value = Dist.CLIENT, modid = Constants.MOD_ID)
 public class ModEvents {
+    private static int pendingSpookyTicks = -1;
+
     @SubscribeEvent
     public static void onPlaySound(PlaySoundEvent e) {
         if (e.getName().equals("ambient.cave")) {
-            Constants.LOG.info("besummoneth me skelton");
-            AnimMngr.selectSpooky();
+            pendingSpookyTicks = 10;
         }
     }
 
@@ -49,6 +50,13 @@ public class ModEvents {
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post e) {
+        if (pendingSpookyTicks > 0) {
+            pendingSpookyTicks--;
+        } else if (pendingSpookyTicks == 0) {
+            pendingSpookyTicks = -1;
+            AnimMngr.selectSpooky();
+        }
+
         if (!runGif) return;
 
         tick++;
