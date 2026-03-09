@@ -1,3 +1,4 @@
 - [x] add short delay because minecraft sounds take a little while to start up
 - [x] fix artifacts ; rip skel 3 it was unfixable  
 - [x] decide if to fullscreen it (or keep it low res) ; both lol
+- [ ] port to newer versions
