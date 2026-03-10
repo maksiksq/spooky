@@ -2,3 +2,4 @@
 - [x] fix artifacts ; rip skel 3 it was unfixable  
 - [x] decide if to fullscreen it (or keep it low res) ; both lol
 - [ ] port to newer versions
+- [ ] make it client side properly
